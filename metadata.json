@@ -1,0 +1,6 @@
+{
+  "name": "تمريض المجد",
+  "description": "مرجع طبي وتمريضي ذكي شامل باللغة العربية: مولّد خطط تمريضية (105 تشخيص NANDA)، موسوعة جراحة المواليد المصورة (24 مرضاً)، الحضانات NICU، رعاية الأطفال، التمريض العام، الحاسبات الطبية، والاختبارات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
